@@ -1,6 +1,3 @@
-# Sistema-Riego-IA-Simbolica
-Prototipo de riego inteligente mediante IA simbólica, basado en reglas y estados utilizando Arduino Uno.
-
 # Sistema de Riego con Inteligencia Artificial Simbólica
 
 Proyecto final de la asignatura de Inteligencia Artificial del Instituto Tecnológico de Ensenada, grupo 8SS.
